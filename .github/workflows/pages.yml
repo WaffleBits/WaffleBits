@@ -36,7 +36,7 @@ jobs:
         run: npm run test:workflow-pins
 
       - name: Audit dependency tree
-        run: npm audit --audit-level=high
+        run: npm audit --audit-level=moderate
 
       - name: Check Astro diagnostics
         run: npm run check
